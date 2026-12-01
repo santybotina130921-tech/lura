@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El calendario de Laura 🪐</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪐</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Chewy&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="moon" aria-hidden="true"></div>
+<main>
+<header class="hero">
+<button class="port" id="port" type="button" aria-label="Saludar a Snoopy">
+<span class="orbit" aria-hidden="true"><i>🪐</i></span>
+<img src="img/portada.jpg" alt="Snoopy piloto mirando el sol">
+</button>
+<h1>El calendario de Laura</h1>
+<p class="sub">24 planetas, un regalo por día hasta Navidad</p>
+<div class="prog"><div class="bar"><i id="bar"></i></div><p class="pt" id="pt"></p></div>
+<button class="wish" id="wish" type="button">⭐ Pedir un deseo</button>
+<p class="pt" id="hint"></p>
+</header>
+<section class="grid" id="grid" aria-label="Casillas de diciembre"></section>
+<p class="pt" id="msg" role="status"></p>
+<section class="con" aria-label="Tu constelación">
+<h2>Tu constelación</h2>
+<p class="pt">Cada casilla que abres enciende una estrella.</p>
+<svg id="con" viewBox="0 0 300 250" role="img" aria-label="Constelación en forma de corazón"></svg>
+<p class="pt" id="cmsg"></p>
+</section>
+<footer class="pt">Hecho con cariño, música y muchas estrellas 💜<br><button class="lnk" id="reset" type="button" hidden>Reiniciar progreso (solo vista previa)</button></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="dlg" aria-labelledby="dt">
+<div class="tag" id="dtag"></div>
+<div class="card">
+<img id="di" alt="" hidden>
+<div class="e" id="de"></div>
+<p class="d" id="dd"></p>
+<h2 id="dt"></h2>
+<p class="m" id="dp"></p>
+<div class="nav"><button id="dprev" type="button" aria-label="Anterior">‹</button><button id="dc" type="button">Cerrar</button><button id="dnext" type="button" aria-label="Siguiente">›</button></div>
+</div>
+</dialog>
+<script src="mensajes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

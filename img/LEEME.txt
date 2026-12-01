@@ -1,0 +1,4 @@
+Pon aqui las imagenes:
+- portada.png (opcional, reemplaza el dibujo de arriba)
+- dia-1.jpg ... dia-24.jpg (opcionales, salen dentro de la tarjeta de cada dia)
+Si una imagen no existe, la pagina simplemente no la muestra.
